@@ -1,0 +1,19 @@
+{
+  "name": "fb-messenger-bot",
+  "version": "1.0.0",
+  "description": "FB Messenger E2EE Bot for DM and Groups",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "fb-messenger-e2ee": "^0.1.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
