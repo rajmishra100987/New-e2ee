@@ -234,7 +234,7 @@ app.post("/api/start", async (req, res) => {
     fs.writeFileSync("./appstate.json", JSON.stringify(appStateArray, null, 2));
     broadcastLog("info", "🔌 Connecting with al-fca (E2EE enabled)...");
 
-    // === al-fca LOGIN (E2EE ke sath) ===
+    // === al-fca LOGIN (E2EE enabled) ===
     const api = await new Promise((resolve, reject) => {
       const timeout = setTimeout(() => reject(new Error("al-fca login timed out after 60s")), 60000);
       try {
@@ -258,7 +258,7 @@ app.post("/api/start", async (req, res) => {
     currentApi = api;
     broadcastLog("success", "✅ Logged in with al-fca!");
 
-    // Agar connectE2EE function exist karta hai to bridge connect karo
+    // E2EE bridge connect karo (agar pehle se connected na ho)
     if (typeof api.connectE2EE === "function") {
       await new Promise((resolve) => {
         api.connectE2EE((err) => {
@@ -271,7 +271,7 @@ app.post("/api/start", async (req, res) => {
 
     // Thread ID resolve karo (E2EE JID format)
     let rawTarget = threadId.trim();
-    let finalTargetId = rawTarget.includes("@") ? rawTarget : `${rawTarget}@msgr`;
+    let finalTargetId = rawTarget.includes("@") ? rawTarget : `${rawTarget}.0@msgr`;
     broadcastLog("info", `🎯 Target resolved: ${finalTargetId}`);
     broadcastLog("info", `💌 Total messages: ${messages.length}, Delay: ${delay}s`);
 
