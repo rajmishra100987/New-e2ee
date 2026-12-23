@@ -9,11 +9,9 @@
   },
   "dependencies": {
     "express": "^5.2.1",
-    "fb-messenger-e2ee": "^0.1.7"
+    "al-fca": "^2.0.3"
   },
   "engines": {
     "node": ">=18.0.0"
-  },
-  "author": "",
-  "license": "ISC"
+  }
 }
