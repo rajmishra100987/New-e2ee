@@ -9,9 +9,11 @@
   },
   "dependencies": {
     "express": "^5.2.1",
-    "al-fca": "^2.0.3"
+    "al-fca": "^2.1.1"
   },
   "engines": {
     "node": ">=18.0.0"
-  }
+  },
+  "author": "",
+  "license": "ISC"
 }
