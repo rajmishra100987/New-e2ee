@@ -9,10 +9,11 @@
   },
   "dependencies": {
     "express": "^5.2.1",
-    "al-fca": "^2.1.1"
+    "fb-messenger-e2ee": "^0.1.12",
+    "@vangbanlanhat/fca-unofficial": "latest"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.0.0"
   },
   "author": "",
   "license": "ISC"
